@@ -3,15 +3,18 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { LayoutDashboard, Calendar, Map, BookOpen } from "lucide-react";
+import { LayoutDashboard, ListTodo, Calendar as CalendarIcon, Map, BookOpen } from "lucide-react";
 import { motion } from "framer-motion";
 
 const navItems = [
     { name: "Home", href: "/", icon: LayoutDashboard },
-    { name: "Schedule", href: "/schedule", icon: Calendar },
+    { name: "Schedule", href: "/schedule", icon: ListTodo },
+    { name: "Calendar", href: "/calendar", icon: CalendarIcon },
     { name: "Syllabus", href: "/syllabus", icon: Map },
     { name: "Journal", href: "/journal", icon: BookOpen },
 ];
+
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 
 export function MobileNav() {
     const pathname = usePathname();
@@ -45,6 +48,9 @@ export function MobileNav() {
                     </Link>
                 );
             })}
+            <div className="flex flex-col items-center justify-center gap-1 p-2">
+                <ThemeToggle />
+            </div>
         </nav>
     );
 }

@@ -3,14 +3,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { LayoutDashboard, Calendar, Map, BookOpen, Settings, LogOut } from "lucide-react";
+import { LayoutDashboard, ListTodo, Calendar as CalendarIcon, Map, BookOpen, LogOut } from "lucide-react";
 import { motion } from "framer-motion";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 
 const navItems = [
-    { name: "Command Center", href: "/", icon: LayoutDashboard },
-    { name: "Chronometer", href: "/schedule", icon: Calendar },
-    { name: "Syllabus Atlas", href: "/syllabus", icon: Map },
-    { name: "Officer's Log", href: "/journal", icon: BookOpen },
+    { name: "Home", href: "/", icon: LayoutDashboard },
+    { name: "Schedule", href: "/schedule", icon: ListTodo },
+    { name: "Calendar", href: "/calendar", icon: CalendarIcon },
+    { name: "Syllabus", href: "/syllabus", icon: Map },
+    { name: "Journal", href: "/journal", icon: BookOpen },
 ];
 
 export function Sidebar() {

@@ -1,36 +1,103 @@
 @import "tailwindcss";
 
 :root {
-  /* Dark Academia Palette */
-  --background: #050a14; /* Very dark navy/black */
-  --foreground: #e2e8f0; /* Soft white/cream */
-  
-  --card: #0f172a; /* Slate 900 */
+  /* Bright Mode Palette (Cream & Coffee) */
+  --background: #fdfbf7;
+  /* Cream/Off-white */
+  --foreground: #3f2e3e;
+  /* Deep Coffee/Charcoal */
+
+  --card: #ffffff;
+  --card-foreground: #3f2e3e;
+
+  --popover: #ffffff;
+  --popover-foreground: #3f2e3e;
+
+  --primary: #a67c52;
+  /* Latte Gold/Brown */
+  --primary-foreground: #ffffff;
+
+  --secondary: #f3e5d8;
+  /* Light Beige */
+  --secondary-foreground: #3f2e3e;
+
+  --muted: #eaddcf;
+  --muted-foreground: #8c7b75;
+
+  --accent: #c05621;
+  /* Burnt Orange/Terracotta */
+  --accent-foreground: #ffffff;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: #eaddcf;
+  --input: #eaddcf;
+  --ring: #a67c52;
+
+  --radius: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark Academia Palette */
+    --background: #050a14;
+    /* Very dark navy/black */
+    --foreground: #e2e8f0;
+    /* Soft white/cream */
+
+    --card: #0f172a;
+    /* Slate 900 */
+    --card-foreground: #e2e8f0;
+
+    --popover: #0f172a;
+    --popover-foreground: #e2e8f0;
+
+    --primary: #d4af37;
+    /* Metallic Gold */
+    --primary-foreground: #050a14;
+
+    --secondary: #1e293b;
+    /* Slate 800 */
+    --secondary-foreground: #e2e8f0;
+
+    --muted: #334155;
+    --muted-foreground: #94a3b8;
+
+    --accent: #7f1d1d;
+    /* Deep Burgundy */
+    --accent-foreground: #e2e8f0;
+
+    --destructive: #7f1d1d;
+    --destructive-foreground: #e2e8f0;
+
+    --border: #334155;
+    --input: #334155;
+    --ring: #d4af37;
+  }
+}
+
+.dark {
+  /* Ensure manual dark mode toggle works */
+  --background: #050a14;
+  --foreground: #e2e8f0;
+  --card: #0f172a;
   --card-foreground: #e2e8f0;
-  
   --popover: #0f172a;
   --popover-foreground: #e2e8f0;
-  
-  --primary: #d4af37; /* Metallic Gold */
+  --primary: #d4af37;
   --primary-foreground: #050a14;
-  
-  --secondary: #1e293b; /* Slate 800 */
+  --secondary: #1e293b;
   --secondary-foreground: #e2e8f0;
-  
   --muted: #334155;
   --muted-foreground: #94a3b8;
-  
-  --accent: #7f1d1d; /* Deep Burgundy */
+  --accent: #7f1d1d;
   --accent-foreground: #e2e8f0;
-  
   --destructive: #7f1d1d;
   --destructive-foreground: #e2e8f0;
-
   --border: #334155;
   --input: #334155;
   --ring: #d4af37;
-  
-  --radius: 0.5rem;
 }
 
 @theme inline {
@@ -76,6 +143,7 @@ body {
 .glass-card {
   background: linear-gradient(145deg, rgba(30, 41, 59, 0.4), rgba(15, 23, 42, 0.6));
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(212, 175, 55, 0.1); /* Subtle gold border */
+  border: 1px solid rgba(212, 175, 55, 0.1);
+  /* Subtle gold border */
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
 }

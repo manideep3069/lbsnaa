@@ -1,6 +1,7 @@
 import { FocusTimer } from "@/components/journal/FocusTimer";
 import { JournalEntry } from "@/components/journal/JournalEntry";
 import { StreakFire } from "@/components/journal/StreakFire";
+import { BurnJournal } from "@/components/journal/BurnJournal";
 
 export default function JournalPage() {
     return (
@@ -26,6 +27,7 @@ export default function JournalPage() {
                         </div>
                         <p className="mt-2 text-xs text-muted-foreground">Consistency is key.</p>
                     </div>
+                    <BurnJournal />
                 </div>
 
                 <div className="h-[500px]">
